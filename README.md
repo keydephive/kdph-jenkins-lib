@@ -95,6 +95,14 @@ Successful OIDC deploys emit on the KeyDepHive side:
 Revoke the OIDC trust (or tighten claim matchers) to cut off future builds without
 rotating secrets in Jenkins.
 
+## Branches
+
+| Branch | Use |
+|--------|-----|
+| `dev` | Active development |
+| `uat` | Pre-production / customer UAT |
+| `main` | Stable (default) |
+
 ## Versioning
 
-Tag releases as `vMAJOR.MINOR.PATCH`. Customers should pin a tag in `@Library('keydephive@v…')`.
+Tag releases from `main` as `vMAJOR.MINOR.PATCH`. Customers should pin a tag in `@Library('keydephive@v…')` (or `main` / `uat` / `dev` for rolling tracks).
